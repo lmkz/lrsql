@@ -33,3 +33,4 @@ lrs-admin-ui-*.zip
 /tmp/
 # Templates
 node_modules/
+/.vs
